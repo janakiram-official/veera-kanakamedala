@@ -365,8 +365,15 @@ footer{flex-wrap:wrap;gap:12px 24px}
  #contact{padding-bottom:64px}
  #contact form{transform:none}
  textarea,select{font-size:16px}
- .track.pinned section[id]{position:relative;top:auto;min-height:0}
- .track.pinned:after{display:none}
+ #work,#journey{padding-block:14px;touch-action:pan-y pinch-zoom}
+ #work,#journey .split{gap:12px}
+ #work .scene,#journey .scene{height:clamp(125px,25svh,48vw)}
+ #work h2,#journey h2{font-size:clamp(26px,7.5vw,36px);margin:8px 0}
+ #tabs button,#steps button{padding-block:9px;min-height:44px}
+ #steps{margin-bottom:10px}
+ #work #story,html:lang(te) #work #story{margin-top:10px}
+ #work #story,#bio{font-size:15px;line-height:1.45}
+ .track.pinned section[id]{top:var(--pin-top);min-height:0}
 }
 @media(max-width:380px){
  header{gap:6px 8px}
