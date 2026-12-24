@@ -340,3 +340,46 @@ footer{flex-wrap:wrap;gap:12px 24px}
  #work .motif-gear{left:4%;right:auto}
 }
 @media(max-height:500px){.motif{display:none!important}}
+
+/* Mobile layout refinements */
+@media (max-width:740px){
+ html{scroll-padding-top:110px}
+ header{position:sticky;display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;padding:8px 4% 0}
+ header>.brand{min-width:0;flex:1 1 auto}
+ header .preferences{flex:0 1 auto;max-width:100%}
+ nav{order:3;flex:0 0 calc(100% + 8.34%);width:calc(100% + 8.34%);margin-inline:-4.17%;padding:0 4.17%;gap:clamp(16px,5vw,26px);overscroll-behavior-inline:contain;scrollbar-width:none}
+ nav::-webkit-scrollbar{display:none}
+ nav a{padding:9px 0 27px;min-height:42px}
+ .nav-bike{bottom:2px}
+ .hero{min-height:0}
+ .copy{max-width:100%}
+ h1{overflow-wrap:anywhere}
+ main section[id]{min-height:0;scroll-margin-top:110px}
+ #about{grid-template-columns:minmax(0,1fr) minmax(92px,29%);align-content:start}
+ #about figure{width:100%;max-width:230px}
+ #about .biography{min-width:0}
+ #leadership{clip-path:none}
+ .grid{gap:22px 14px}
+ #cards{overscroll-behavior-inline:contain;-webkit-overflow-scrolling:touch}
+ #cards button{min-width:0}
+ #contact{padding-bottom:64px}
+ #contact form{transform:none}
+ textarea,select{font-size:16px}
+ .track.pinned section[id]{position:relative;top:auto;min-height:0}
+ .track.pinned:after{display:none}
+}
+@media(max-width:380px){
+ header{gap:6px 8px}
+ .brand{max-width:55%;font-size:clamp(12px,3.6vw,15px)}
+ .preferences{gap:3px}
+ .themes{gap:0}
+ #lang{font-size:12px}
+ #about{grid-template-columns:minmax(0,1fr) 25%;column-gap:10px}
+ #about .role{font-size:12px}
+ #cards button{width:86vw}
+ #cards button:last-child{margin-right:calc(14vw - var(--edge))}
+}
+@media(prefers-reduced-motion:reduce){
+ .track.pinned section[id]{position:relative;top:auto}
+ .track.pinned:after{display:none}
+}
